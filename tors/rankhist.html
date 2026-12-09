@@ -37,14 +37,14 @@ By Mazur's theorem, we know that
 <p>
 On the other hand, it is not known what values of rank <i>r</i> are
 possible for elliptic curves over <b>Q</b>. The "folklore"
-conjecture is that a rank can be arbitrary large. 
+conjecture is that the rank can be arbitrary large. 
 However there are also recent heuristic arguments that suggest 
 the boundedness of the rank of elliptic curves. 
 The current 
-record is an example of elliptic curve with 
+record is an example of an elliptic curve with 
 <b>rank &ge; <a href="rk32.html">32</a>,  
-found by Elkies, Klagsbrun and Li 2026</b>
-(the previous record were
+found by Elkies, Klagsbrun and Li in 2026</b>
+(the previous records were
 rank &ge; <a href="rk31.html">31</a>,  
 found by Alp&ouml;ge and Howell in 2026,  
 rank &ge; <a href="rk30.html">30</a>, 
@@ -56,7 +56,7 @@ found by Elkies in 2006).
 The highest rank of an 
 elliptic curve which is (unconditionally) known exactly (not only a lower bound for rank) 
 is equal to <a href="rkeq22.html">22</a>, 
-and it is found by Samuel Li in September 2026. 
+and was found by Samuel Li in September 2026. 
 It improves previous records due to Kretschmer 
 (rank = <a href="rkeq10.html">10</a>), 
 Schneiders-Zimmer (rank = <a href="rkeq11.html">11</a>),  
@@ -71,14 +71,27 @@ assuming only the Riemann Hypothesis for Dedekind zeta functions of totally real
 The argument combines the Brumer-Kramer bound, a class group computation for the associated totally real cubic field, 
 and the 2-parity theorem; it uses neither BSD nor finiteness of Sha.
 <br>
-The exact rank of several other curves of rank &ge; 32 has also been determined by R. Jain under 
-the Riemann Hypothesis for Dedekind zeta functions. 
-For those curves whose associated cubic fields are totally real, 
-the same restricted hypothesis suffices.
+The exact rank of all nine curves of rank &ge; 32 known as of 8 December 2026 has been determined by R. Jain 
+under the Riemann Hypothesis for Dedekind zeta functions. For those curves whose associated cubic fields are totally real, 
+the same restricted hypothesis suffices. The updated <i>rankbound</i> database
+(R. Jain, 8 Dec 2026, <a href="https://zenodo.org/records/24984593">version 3.2</a>)
+determines the exact rank of 8,810 of the 8,815 curves
+in the ICARM database, unconditionally for 4,537 curves
+and conditionally for 4,273 curves.
 <br>
-In November 2026, Axiom Math and Baiying Liu (arXiv:2612.00545) announced proofs of 
-the Riemann Hypothesis for Dedekind zeta functions of totally real number fields, 
-which would make the corresponding rank determinations unconditional. These proofs have not yet been independently verified.
+In November 2026, Axiom Math and Baiying Liu
+(<a href="https://arxiv.org/abs/2612.00545">arXiv:2612.00545</a>)
+announced proofs of the Riemann Hypothesis for Dedekind zeta
+functions of totally real and CM number fields, which would
+make the corresponding rank determinations unconditional.
+These proofs have not yet been fully independently verified.
+<br>
+On 7 December 2026, L. Alp&ouml;ge and an anonymous
+collaborator announced a proof of the Riemann Hypothesis
+for Dedekind zeta functions of arbitrary number fields,
+which would make all these rank determinations unconditional.
+Formal statements of the results have been released,
+but the proofs have not yet been made public.
 <br>
 See the <a href="https://elliptic-rank.icarm.cloud/curves?minrank=32">ICARM Elliptic Curve Rank Leaderboard</a> 
 for the current list of curves of rank &ge; 32.
@@ -158,7 +171,7 @@ curve(s) and independent points
 <h3>References:</h3>
 <ol>
 <li>G. Billing, <em>Beitrage zur arithmetischen Theorie der ebenen 
-kubishen Kurven vom Geschlecht Eins</em>, Nova Acta Soc. Sci. 
+kubischen Kurven vom Geschlecht Eins</em>, Nova Acta Soc. Sci. 
 Upsal. (4) <b>11</b> (1938), Nr.1, Diss.165.
 <p>
 <li>A. Wiman, <em>Uber den Rang von Kurven <i>y</i><sup>2</sup> = 
@@ -178,7 +191,7 @@ with large rank</em>, Math. Comp. <b>28</b> (1974), 851-853.
 <li>D.E. Penney and C. Pomerance, <em>Three elliptic curves with rank at least seven</em>, Math. Comp. <b>29</b> (1975), 965-967. 
 <p>
 <li>F.J. Grunewald and R. Zimmert, <em>Uber einige rationale elliptische 
-Kurven mit treiem Rang &ge; 8</em>, J. Reine Angew. Math. 
+Kurven mit freiem Rang &ge; 8</em>, J. Reine Angew. Math. 
 <b>296</b> (1977), 100-107.
 <p>
 <li>A. Brumer and K. Kramer, <em>The rank of elliptic curves</em>, 
@@ -264,7 +277,7 @@ Number Theory Listserver, Jun 2006.
 <p>
 <li>N. D. Elkies, Personal communication, 2009.
 <p>
-<li>N. D. Elkies and Z. Klagsbrun, <em>New rank records for elliptic curves faving rational torsion</em>, 
+<li>N. D. Elkies and Z. Klagsbrun, <em>New rank records for elliptic curves having rational torsion</em>, 
 Proceedings of the Fourteenth Algorithmic Number Theory Symposium, Mathematical Sciences Publishers, Berkeley, 2020, pp. 233-250.
 <p>
 <li>N. D. Elkies and Z. Klagsbrun, <em><b>Z</b><sup>29</sup> in E(<b>Q</b>)</em>, 
