@@ -99,8 +99,19 @@ removing the remaining external mathematical axioms.
 The formalization is reported to use only the three standard Lean axioms, 
 but independent verification is still pending.
 <br>
-On 12 December 2026, OpenAI released a Lean formalization of the Extended Riemann Hypothesis for Dedekind zeta functions of arbitrary number fields. On the same day, Andrew Sutherland (MIT) completed an independent computational verification of the formalized theorems using multiple Lean kernels, confirming that only the three standard Lean axioms are required. Verification that the formal statements faithfully capture the classical mathematical conjecture remains a separate issue. This result, once fully validated, 
-would remove the Riemann Hypothesis assumption from Jain's rank determinations.
+On 12 December 2026, OpenAI released a Lean formalized proof
+of the Extended Riemann Hypothesis for Dedekind zeta functions
+of arbitrary number fields. On the same day, Andrew Sutherland
+completed an
+<a href="https://math.mit.edu/~drew/erh/">independent
+computational verification</a> of the formalized theorems
+using multiple Lean kernels, confirming that only the three
+standard Lean axioms are required. The formal statement of
+ERH agrees with the classical formulation, and Sutherland
+has also <a href="https://math.mit.edu/~drew/bridges/">verified
+in Lean</a> that it is definitionally equivalent to the
+corresponding statement in Google DeepMind's Formal
+Conjectures project.
 <br>
 See the <a href="https://elliptic-rank.icarm.cloud/curves?minrank=32">ICARM Elliptic Curve Rank Leaderboard</a> 
 for the current list of curves of rank &ge; 32.
