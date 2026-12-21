@@ -171,15 +171,19 @@ Page 15, line 20: Instead of 8539880 it should be 9539880.
 Page 16: In December 2026, A. Dujella, M. Kazalicki and
 S. Slijep&#269;evi&#263;, in
 <em>Regularity and finiteness of Diophantine quadruples
-with square shifts</em> (Hexagon:2612.04827v1),
-reduced the conjecture that every <i>D</i>(4)-quadruple
-is regular to an explicit finite computation, which is
-in progress.
+with square shifts</em>
+(<a href="https://hexagonmath.org/2612.04827v2">Hexagon:2612.04827v2</a>),
+proved that every <i>D</i>(4)-quadruple is regular.
+The proof includes a finite verification involving
+approximately 3.5&middot;10<sup>10</sup> modular comparisons.
 In the same paper, they proved that for every integer
 <i>k</i>&ge;4 there exists an irregular
 <i>D</i>(<i>k</i><sup>2</sup>)-quadruple.
-It remains open whether every <i>D</i>(9)-quadruple
-is regular.
+Thus, <i>k</i>=3 is the only remaining case in the
+classification of positive integers <i>k</i> for which
+every <i>D</i>(<i>k</i><sup>2</sup>)-quadruple is regular.
+There are only finitely many irregular <i>D</i>(9)-quadruples,
+and none of them contains two distinct Euler triples.
 See Problem 4.7 in the
 <a href="pdf/open2.pdf">list of open problems</a>.
 <p>
@@ -214,15 +218,23 @@ the number of irregular
 is an absolute, but ineffective, constant.
 Consequently, for every fixed <i>k</i>, all but finitely
 many <i>D</i>(<i>k</i><sup>2</sup>)-quadruples are regular.
-It also follows that the number of
-<i>D</i>(<i>k</i><sup>2</sup>)-quintuples is bounded
-by a polynomial in <i>k</i>.
+Moreover, by Corollary 9.3 of the same paper, the total
+number of <i>D</i>(<i>k</i><sup>2</sup>)-quintuples
+is at most
+(2<i>k</i>)<sup><i>K</i></sup>((2<i>k</i>)<sup><i>K</i></sup>&minus;1)/6.
 Indeed, every such quintuple contains at least three
 irregular quadruples, and any two of them uniquely
 determine the quintuple.
 <br>
-Conjecture 1.5.2, concerning nonsquare <i>n</i>,
-remains open.
+In December 2026, G. Dra&#382;i&#263;
+(<a href="https://hexagonmath.org/2612.05536v1">Hexagon:2612.05536v1</a>)
+proposed an unconditional and effective proof of
+Conjecture 1.5.2, obtaining an upper bound of the form
+(100|<i>n</i>|)<sup><i>C</i></sup> for the total number
+of <i>D</i>(<i>n</i>)-quadruples of positive integers
+for each nonsquare integer <i>n</i>, where <i>C</i>
+is an absolute effective constant.
+The proposed proof is awaiting independent verification.
 See Problem 1.7 in the
 <a href="pdf/open2.pdf">list of open problems</a>.
 <p>
@@ -350,7 +362,7 @@ the additional condition that the elliptic curve
 <i>j</i>-invariant should be included.
 <p>
 Page 72: In Table 2.3, in the row corresponding to 0
-it should read "22 Prokhorenkov",
+it should read "22 Prokhorenkov, Naskrecki",
 in the row corresponding to <b>Z</b>/6<b>Z</b>
 it should read "4 Jaswal, Naskrecki, Najman",
 in the row corresponding to <b>Z</b>/7<b>Z</b>
@@ -415,9 +427,9 @@ it should be added "Jaswal",
 in the row corresponding to <b>Z</b>/8<b>Z</b>
 it should be added "Dujella, Peral, and Youmbai, Naskrecki",
 in the row corresponding to <b>Z</b>/9<b>Z</b>
-it should be added "Youmbai, Badesa, Najman",
+it should be added "Youmbai, Badesa, Najman, Naskrecki",
 in the row corresponding to <b>Z</b>/10<b>Z</b>
-it should be added "Najman",
+it should be added "Najman, Naskrecki",
 in the row corresponding to <b>Z</b>/12<b>Z</b>
 it should be added "Najman, Youmbai",
 and in the row corresponding to
@@ -438,7 +450,9 @@ Diophantine sextuples of Tito Piezas III.
 The rank-22 construction is closely related to the construction of
 Diophantine sextuples discussed in [Dujella and Kazalicki,
 More on Diophantine Sextuples].
-See <a href="https://github.com/7fff-zip/ec-misc/tree/7b1c7e67875fabb4fe37508bed97200a6fe97da25d6c0d939c7dc382ac00f294/rank-22-q-t">Prokhorenkov's repository</a>.
+See <a href="https://github.com/7fff-zip/ec-misc/tree/7b1c7e67875fabb4fe37508bed97200a6fe97da25d6c0d939c7dc382ac00f294/rank-22-q-t">Prokhorenkov's repository</a>. 
+The lower bound <i>G</i>(0) &ge; 22 was also obtained
+by Bartosz Naskr&#281;cki (2026).
 <p>
 Naccarato further constructed a family of elliptic curves with trivial
 torsion and rank at least 23, parametrized by the rational points
