@@ -135,7 +135,7 @@ developed for the study of different problems. Note
 that this result entails the non-existence of <i>D</i>(-4)-quadruples,
 because in [<a href="ref.html#44">44</a>] it was shown that all elements of a
 <i>D</i>(-4)-quadruple are even.
-
+Thus, the existence of <i>D</i>(<i>n</i>)-quadruples remains open only for <i>n</i> = −3, 3, 5, 8, 12 and 20.
 <p>
 
 Theorem 3.2 was proved by considering the following six cases: 
@@ -187,8 +187,10 @@ An open question is whether the set <i>U</i> is finite or not.
 There are infinitely many <i>D</i>(1)-quadruples 
 (e.g. {<i>k</i> - 1, <i>k</i> + 1, 4<i>k</i>, 16<i>k</i><sup>3</sup> - 4<i>k</i>} for <i>k</i> &ge; 2). 
 More precisely, it was proved in [<a href="ref.html#195">195</a>] that the number of <i>D</i>(1)-quadruples with elements
-&le; <i>N</i> is <nobr>&asymp; <i>C</i> <i>N</i><sup>1/3</sup> log <i>N</i>,</nobr> 
-where <nobr><i>C</i> &approx; 0.338285.</nobr>
+&le; <i>N</i> is <nobr>&sim; <i>C</i> <i>N</i><sup>1/3</sup> log <i>N</i>,</nobr> 
+where <nobr><i>C</i> &approx; 0.338285.</nobr> 
+In 2026, Natanael Wildner Fraga [<a href="ref.html#616">616</a>] extended this asymptotic formula to 
+<i>D</i>(<i>k</i><sup>2</sup>)-quadruples for every fixed positive integer <i>k</i>.
 <p>
  
 If <i>n</i> is a perfect square, say <i>n</i> = <i>k</i><sup>2</sup>, 
@@ -210,7 +212,13 @@ finitely many <i>D</i>(<i>n</i>)-quadruples.
 <p>
 
 The conjecture is known to be true for <i>n</i> &equiv; 2 mod 4, <i>n</i> = -1 and <i>n</i> = -4.  
-Motivated with this conjecture, in [<a href="ref.html#411">411</a>]
+In December 2026, Goran Dra&#382;i&#263; [<a href="ref.html#639">639</a>] proposed an effective proof of 
+Conjecture <a href="dn.html#cnj3.1">3.1</a>, giving an upper bound of the form (100|<i>n</i>|)<sup><i>C</i></sup>, 
+with an absolute effective constant <i>C</i>. Another proof of the finiteness assertion was obtained by Jamal Agbanwa, 
+with two versions formalized in Lean. Independent verification of these results is pending.
+<p>
+
+Motivated with Conjecture <a href="dn.html#cnj3.1">3.1</a>, in [<a href="ref.html#411">411</a>]
 it was considered the question, for given integer <i>n</i> which is not a perfect square, 
 what can be said about the largest element in a <i>D</i>(<i>n</i>)-quadruple. 
 Let {<i>a</i>, <i>b</i>, <i>c</i>, <i>d</i>} be a <i>D</i>(<i>n</i>)-quadruple such that 
@@ -312,7 +320,8 @@ Putting all these estimates together, we obtain Theorem <a href="#th3.3">3.3</a>
 <p>
 By improving estimates for the number of very small elements, 
 Becker and Ram Murty [<a href="ref.html#398">398</a>] proved that 
-<i>M</i><sub><i>n</i></sub> &lt; 2.6071 log|<i>n</i>| holds for sufficiently large |<i>n</i>|.
+<i>M</i><sub><i>n</i></sub> &lt; 2.6071 log|<i>n</i>| holds for sufficiently large |<i>n</i>|. 
+Yip [<a href="ref.html#529">529</a>] improved this estimate to <i>M</i><sub><i>n</i></sub> &lt; (2+o(1)) log|<i>n</i>|.
 <p>
 In 2005, Dujella and Luca [<a href="ref.html#132">132</a>] proved that 
 <i>M</i><sub><i>p</i></sub> &lt 3 <sup><b>.</b></sup> 2<sup>168</sup> holds for all primes <i>p</i>. 
@@ -361,6 +370,11 @@ consisting of perfect squares (so they are also <i>D</i>(0)-quadruples). E.g.
 {2916, 132496, 10000, 28224} is a <i>D</i>(67076100), <i>D</i>(1625702400) and <i>D</i>(0)-quadruple, 
 while {2133516100, 14428814400, 16048835856, 88439622544} is a <i>D</i>(361870328733788160000), 
 <i>D</i>(120743569936436464836) and <i>D</i>(0)-quadruple.  
+In December 2026, Krzysztof Wojewoda and Theodor Engoy found examples of quadruples having the property <i>D</i>(<i>n</i>) 
+for three distinct nonzero integers <i>n</i>. An example with all positive elements, found by Engoy, 
+is {119164, 1026256, 21437500, 132137500},  
+with <i>n</i> = 1323465775625, 23894842160000 and 65800285040000.
+
 <p>
 Furthermore, in [<a href="ref.html#452">452</a>], 
 Dujella, Kazalicki &amp; Petricevic showed that there are infinitely many quintuples consisting of perfect squares 
